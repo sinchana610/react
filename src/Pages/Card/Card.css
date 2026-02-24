@@ -1,0 +1,39 @@
+.container{
+    /* background-color: black; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    .apps{
+        border: 2px solid black;
+        /* background-color: white; */
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 330px;
+        height: 350px;
+        border-radius: 10px;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        p{
+            font-size: 14px;
+            text-align: justify;
+        }
+        img{
+            width: 200px;
+            height: 150px;
+            border-radius: 10px;
+        }
+        button{
+            width: 150px;
+            font-size: 16px;
+            padding: 5px;
+            border-radius: 10px;
+            color: beige;
+            background-color: black;
+        }
+    }
+}
